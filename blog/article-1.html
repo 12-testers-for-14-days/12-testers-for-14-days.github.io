@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+ <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#ffffff" />
+    
+    <!-- Enhanced SEO Meta Tags -->
+    <title>Google Play Closed Testing Opt-In Link: Full Guide</title>
+    <meta name="description" content="What is the Google Play closed testing opt-in link, where to find it in Play Console, and how testers join - plus fixes for when the link does not work.">
+    <meta name="keywords" content="google play closed testing opt in link, closed testing opt in link, google play opt in link, how to join closed testing google play, google play closed testing invite link, play console opt in link, google play beta opt in link, closed testing tester link">
+    <meta name="author" content="Nabeel Saleem">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <link rel="canonical" href="https://12-testers-for-14-days.github.io/blog/google-play-closed-testing-opt-in-link/">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:title" content="Google Play Closed Testing Opt-In Link: The Complete Guide">
+    <meta property="og:description" content="Find your closed testing opt-in link in Play Console, get all 12 testers enrolled, and fix the errors that stop testers from joining.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://12-testers-for-14-days.github.io/blog/google-play-closed-testing-opt-in-link">
+    <meta property="og:image" content="https://12-testers-for-14-days.github.io/assets/og-image.png">
+    <meta property="article:published_time" content="2026-12-09T08:00:00+00:00">
+    <meta property="article:modified_time" content="2026-12-09T08:00:00+00:00">
+    <meta property="article:author" content="Nabeel Saleem">
+    <meta property="article:section" content="Android Development">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Google Play Closed Testing Opt-In Link Guide">
+    <meta name="twitter:description" content="Where to find the closed testing opt-in link, how testers join, and fixes for common opt-in errors.">
+    <meta name="twitter:image" content="https://12-testers-for-14-days.github.io/assets/og-image.png">
+    
+    <!-- Favicons -->
+    <link rel="icon" type="image/x-icon" href="/assets/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "Google Play Closed Testing Opt-In Link: Full Guide",
+      "description": "A complete guide to the Google Play closed testing opt-in link: what it is, where to find it in Play Console, how testers join, and how to fix common opt-in errors.",
+      "image": "https://12-testers-for-14-days.github.io/assets/og-image.png",
+      "author": {
+        "@type": "Person",
+        "name": "Nabeel Saleem"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "12 Testers for 14 Days",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://12-testers-for-14-days.github.io/assets/logo.png"
+        }
+      },
+      "datePublished": "2026-12-09T08:00:00+00:00",
+      "dateModified": "2026-12-09T08:00:00+00:00",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://12-testers-for-14-days.github.io/blog/google-play-closed-testing-opt-in-link"
+      }
+    }
+    </script>
+    
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+                "@type": "Question",
+                "name": "Can I share the opt-in link publicly to get more testers?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Sharing the link publicly does not add anyone to your test. Only Google accounts already on your track's tester list can complete the opt-in. Add people to your tester list first, then send the link to them directly."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Does the Google Play closed testing opt-in link expire?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "The link stays valid for as long as the testing track exists. If you delete the track or create a new one, the old link stops working and the new track gets a new link — so always copy the link from the track your testers are listed on."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Can testers join without the opt-in link?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "There is no way around the opt-in step itself. Testers can reach the opt-in page through the invitation email Google sends them, which contains the same link, or through the link you send them directly — either way, they must open the page and tap \"Become a tester.\""
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "What happens if a tester opts out in the middle of the 14 days?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Your active tester count drops immediately. If it falls below 12, your 14-day streak can break and you may have to start over. Send the tester the link again right away, and keep 14 or 15 testers on your list as a buffer so one dropout never breaks the test."
+                }
+        },
+        {
+                "@type": "Question",
+                "name": "Is the opt-in link the same for every tester?",
+                "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yes. There is one link per closed testing track, and every tester on that track uses it. Access is controlled by the tester list, not by unique links — so if a tester cannot opt in, their account is almost certainly not on the list, or they are signed into a different account."
+                }
+        }
+]
+    }
+    </script>
+    
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://12-testers-for-14-days.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://12-testers-for-14-days.github.io/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Opt-In Link Guide",
+          "item": "https://12-testers-for-14-days.github.io/blog/google-play-closed-testing-opt-in-link"
+        }
+      ]
+    }
+    </script>
+
+    <style>
+        /* =========================================================
+           Global CSS & Master Template Design
+           ========================================================= */
+        :root {
+          --bg-page: #ffffff;
+          --bg-hero: linear-gradient(180deg, #dbeafe 0%, #eff6ff 100%);
+          --bg-alt: #f8fafc;
+          --bg-dark: #0b1120;
+          
+          --text-main: #0f172a;
+          --text-muted: #475569;
+          --text-light: #94a3b8;
+          
+          --primary: #0f766e;
+          --primary-hover: #115e59;
+          --primary-light: #ccfbf1;
+          --accent: #10b981;
+          --warning: #f59e0b;
+          --danger: #ef4444;
+          
+          --border: #e2e8f0;
+          --shadow-sm: 0 1px 3px rgba(0,0,0,0.05);
+          --shadow: 0 4px 6px -1px rgba(0,0,0,0.08);
+          --shadow-lg: 0 10px 15px -3px rgba(0,0,0,0.08);
+          --shadow-xl: 0 25px 50px -12px rgba(0,0,0,0.25);
+          
+          --font-sans: 'Inter', sans-serif;
+          --font-display: 'Space Grotesk', sans-serif;
+          --font-mono: 'JetBrains Mono', monospace;
+          
+          --radius: 12px;
+          --radius-lg: 20px;
+          --transition: 0.2s ease-in-out;
+        }
+
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: var(--font-sans); color: var(--text-muted); background: var(--bg-page); line-height: 1.7; overflow-x: hidden; font-size: 16px; }
+        h1, h2, h3, h4, h5, h6 { font-family: var(--font-display); color: var(--text-main); font-weight: 700; line-height: 1.25; letter-spacing: -0.02em; }
+        a { color: var(--primary); text-decoration: none; transition: color var(--transition); }
+        a:hover { color: var(--primary-hover); }
+        img, svg { max-width: 100%; display: block; }
+        ul, ol { padding: 0; margin: 0; list-style: none; } 
+
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 1.5rem; }
+
+        /* ---------- Header ---------- */
+        .header { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); padding: 1rem 0; }
+        .header-inner { display: flex; justify-content: space-between; align-items: center; }
+        .brand { display: flex; align-items: center; gap: 0.5rem; font-weight: 800; font-size: 1.25rem; color: var(--text-main); font-family: var(--font-display); }
+        .brand-icon { width: 32px; height: 32px; background: #0f172a; color: #fff; border-radius: 8px; display: grid; place-items: center; position: relative; font-size: 14px; font-family: var(--font-sans); }
+        .brand-icon::after { content: ''; position: absolute; bottom: -2px; right: -2px; width: 10px; height: 10px; background: #10b981; border: 2px solid #fff; border-radius: 50%; }
+        .nav-links { display: flex; gap: 2rem; }
+        .nav-links a { color: var(--text-muted); font-weight: 500; font-size: 0.95rem; }
+        .nav-links a:hover, .nav-links a.active { color: var(--text-main); }
+        .header-actions { display: flex; align-items: center; gap: 1rem; }
+        .lang-select { border: 1px solid var(--border); background: #fff; padding: 0.5rem 1rem; border-radius: 20px; font-size: 0.875rem; font-weight: 500; display: flex; align-items: center; gap: 0.5rem; cursor: pointer; }
+
+        /* ---------- Buttons ---------- */
+        .btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; padding: 0.75rem 1.5rem; font-weight: 600; border-radius: 8px; cursor: pointer; transition: all var(--transition); border: none; font-family: var(--font-sans); font-size: 0.95rem; }
+        .btn-primary { background: var(--primary); color: #fff; }
+        .btn-primary:hover { background: var(--primary-hover); transform: translateY(-1px); box-shadow: var(--shadow); color: #fff; }
+        .btn-outline { background: #fff; border: 1px solid var(--border); color: var(--text-main); }
+        .btn-outline:hover { background: var(--bg-alt); }
+
+        /* ---------- Reading Progress Bar ---------- */
+        .reading-progress { position: fixed; top: 0; left: 0; height: 4px; background: var(--primary); z-index: 1001; width: 0%; transition: width 0.1s ease-out; }
+
+        /* ---------- Breadcrumb ---------- */
+        .breadcrumb { margin: 2rem auto 0; font-size: 0.875rem; color: var(--text-light); }
+        .breadcrumb ol { display: flex; flex-wrap: wrap; gap: 8px; }
+        .breadcrumb li { display: flex; align-items: center; }
+        .breadcrumb li:not(:last-child)::after { content: "›"; margin-left: 8px; color: var(--text-light); font-size: 1.2em; line-height: 1; }
+        .breadcrumb a { color: var(--text-light); font-weight: 500; }
+        .breadcrumb a:hover { color: var(--primary); }
+        .breadcrumb li:last-child { color: var(--text-main); font-weight: 600; }
+
+        /* ---------- Blog Layout ---------- */
+        .blog-hero { text-align: center; padding: 4rem 0 3rem; border-bottom: 1px solid var(--border); background: var(--bg-alt); margin-bottom: 3rem; }
+        .article-category { display: inline-block; background: var(--primary-light); color: var(--primary-hover); padding: 0.35rem 1rem; border-radius: 20px; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; font-family: var(--font-mono); margin-bottom: 1.5rem; }
+        .article-title { font-size: clamp(2.5rem, 5vw, 3.5rem); max-width: 900px; margin: 0 auto 1.5rem; }
+        .article-meta { display: flex; justify-content: center; align-items: center; gap: 1.5rem; color: var(--text-light); font-size: 0.95rem; font-weight: 500; flex-wrap: wrap; }
+        .article-meta span { display: flex; align-items: center; gap: 0.5rem; }
+        .author-avatar { width: 28px; height: 28px; border-radius: 50%; background: var(--text-main); color: #fff; display: grid; place-items: center; font-size: 0.75rem; font-weight: 700; font-family: var(--font-display); }
+
+        .article-layout { display: grid; grid-template-columns: 280px 1fr; gap: 4rem; align-items: start; padding-bottom: 5rem; }
+
+        /* ---------- Sticky Sidebar (TOC) ---------- */
+        .toc-sidebar { position: sticky; top: 100px; background: #fff; border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 1.5rem; box-shadow: var(--shadow-sm); }
+        .toc-sidebar h3 { font-size: 1rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-main); margin-bottom: 1rem; font-family: var(--font-mono); display: flex; align-items: center; gap: 0.5rem; }
+        .toc-list { display: flex; flex-direction: column; gap: 0.5rem; }
+        .toc-list a { color: var(--text-muted); font-size: 0.9rem; font-weight: 500; line-height: 1.4; padding: 0.5rem 0.75rem; border-radius: 6px; transition: all var(--transition); border-left: 2px solid transparent; }
+        .toc-list a:hover { color: var(--primary); background: var(--bg-alt); }
+        .toc-list a.active { color: var(--primary-hover); background: var(--primary-light); border-left-color: var(--primary); font-weight: 600; }
+
+        /* ---------- Article Content ---------- */
+        .article-content { font-size: 1.125rem; color: var(--text-main); max-width: 800px; }
+        .article-content p { margin-bottom: 1.5rem; color: var(--text-muted); }
+        .article-content h2 { font-size: 2rem; margin: 3.5rem 0 1.5rem; scroll-margin-top: 100px; border-bottom: 2px solid var(--border); padding-bottom: 0.5rem; }
+        .article-content h3 { font-size: 1.5rem; margin: 2.5rem 0 1rem; scroll-margin-top: 100px; }
+        .article-content ul, .article-content ol { margin: 0 0 1.5rem 1.5rem; color: var(--text-muted); }
+        .article-content ul { list-style: disc; } 
+        .article-content ol { list-style: decimal; }
+        .article-content li { margin-bottom: 0.5rem; display: list-item; }
+        .article-content strong { color: var(--text-main); font-weight: 700; }
+
+        /* Info & Warning Boxes */
+        .info-box { background: var(--primary-light); border-left: 4px solid var(--primary); padding: 1.5rem; border-radius: 0 var(--radius) var(--radius) 0; margin: 2.5rem 0; }
+        .info-box.warning { background: #fee2e2; border-left-color: var(--danger); }
+        .info-box h4 { font-size: 1.1rem; margin-bottom: 0.5rem; color: var(--text-main); display: flex; align-items: center; gap: 0.5rem; }
+        .info-box.warning h4 { color: #b91c1c; }
+        .info-box p { margin: 0; font-size: 1rem; color: var(--text-main); }
+        .highlight { background: #fef08a; color: #854d0e; padding: 0.1rem 0.4rem; border-radius: 4px; font-weight: 600; }
+
+        /* Internal Links Box */
+        .internal-links { background: var(--bg-alt); border: 1px solid var(--border); padding: 1.5rem; border-radius: var(--radius); margin: 2.5rem 0; }
+        .internal-links h4 { font-size: 1.1rem; margin-bottom: 1rem; color: var(--text-main); display: flex; align-items: center; gap: 0.5rem; }
+        .internal-links ul { list-style: none; margin: 0; padding: 0; }
+        .internal-links li { display: block; margin-bottom: 0.5rem; padding-bottom: 0.5rem; border-bottom: 1px solid var(--border); }
+        .internal-links li:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+        .internal-links a { display: flex; align-items: center; gap: 0.5rem; font-weight: 500; font-size: 1rem; }
+
+        /* Stats Grid */
+        .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1.5rem; margin: 3rem 0; }
+        .stat-card { background: #fff; padding: 1.5rem; border-radius: var(--radius); text-align: center; box-shadow: var(--shadow-sm); border: 1px solid var(--border); }
+        .stat-number { font-family: var(--font-display); font-size: 2.5rem; font-weight: 800; color: var(--primary); display: block; line-height: 1; margin-bottom: 0.5rem; }
+        .stat-label { font-size: 0.85rem; color: var(--text-muted); font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; }
+
+        /* Mistake Cards */
+        .mistake-grid { display: grid; gap: 1.5rem; margin: 2.5rem 0; }
+        .mistake-card { background: #fff; padding: 1.5rem 1.5rem 1.5rem 4rem; border-radius: var(--radius); box-shadow: var(--shadow-sm); border: 1px solid var(--border); border-left: 4px solid var(--danger); position: relative; }
+        .mistake-number { position: absolute; top: 1.5rem; left: 1rem; width: 32px; height: 32px; background: #fee2e2; color: #b91c1c; border-radius: 50%; display: grid; place-items: center; font-weight: 800; font-size: 1.1rem; }
+        .mistake-card.solution { border-left-color: var(--accent); }
+        .mistake-card.solution .mistake-number { background: var(--primary-light); color: var(--primary-hover); }
+        .mistake-card h4 { font-size: 1.2rem; margin-bottom: 0.5rem; color: var(--text-main); }
+        .mistake-card p { margin: 0; font-size: 1rem; }
+
+        /* ---------- FAQ Section ---------- */
+        .faq-section { margin-top: 4rem; border-top: 2px solid var(--border); padding-top: 4rem; }
+        .faq-section h2 { text-align: center; margin-bottom: 3rem; }
+        .faq-item { background: #fff; border-radius: var(--radius); margin-bottom: 1rem; border: 1px solid var(--border); box-shadow: var(--shadow-sm); overflow: hidden; }
+        .faq-question { padding: 1.5rem; cursor: pointer; display: flex; justify-content: space-between; align-items: center; font-weight: 600; font-size: 1.05rem; color: var(--text-main); transition: background 0.3s; }
+        .faq-question:hover { background: var(--bg-alt); }
+        .faq-answer { padding: 0 1.5rem; max-height: 0; overflow: hidden; transition: max-height 0.4s ease, padding 0.4s ease; color: var(--text-muted); }
+        .faq-item.active .faq-answer { max-height: 600px; padding: 0 1.5rem 1.5rem; }
+        .faq-icon { transition: transform 0.3s; color: var(--primary); font-size: 1.25rem; font-weight: 300; }
+        .faq-item.active .faq-icon { transform: rotate(45deg); }
+
+        /* ---------- Redesigned Bottom CTA ---------- */
+        .cta-section { padding: 0 0 5rem; background: var(--bg-page); }
+        .cta-modern { background-color: #232220; border-radius: 32px; padding: 5rem 2rem; text-align: center; color: #ffffff; max-width: 1000px; margin: 0 auto; box-shadow: 0 20px 40px rgba(0,0,0,0.15); }
+        .cta-modern-badge { display: inline-block; background: rgba(255,255,255,0.1); color: #a1a1aa; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.5rem 1.25rem; border-radius: 99px; margin-bottom: 1.5rem; }
+        .cta-modern h2 { font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 1rem; color: #fff; border: none; padding: 0; }
+        .cta-modern p { color: #a1a1aa; font-size: 1.1rem; max-width: 650px; margin: 0 auto 3rem; line-height: 1.6; }
+        .cta-features-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; max-width: 750px; margin: 0 auto 3rem; }
+        .cta-feature-box { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; padding: 1.25rem 1.5rem; display: flex; align-items: center; gap: 1rem; text-align: left; }
+        .cta-feature-box svg { width: 20px; height: 20px; color: #a1a1aa; flex-shrink: 0; }
+        .cta-feature-text { font-size: 0.95rem; font-weight: 500; color: #e4e4e7; }
+        .btn-white { background: #ffffff; color: #000000; border-radius: 99px; padding: 1rem 3rem; font-weight: 600; font-size: 1.1rem; transition: transform 0.2s; display: inline-block; }
+        .btn-white:hover { background: #f4f4f5; transform: translateY(-2px); color: #000; }
+
+        /* ---------- Exit Intent Popup ---------- */
+        .exit-overlay { position: fixed; inset: 0; background: rgba(11, 17, 32, 0.75); backdrop-filter: blur(4px); z-index: 9999; display: flex; align-items: center; justify-content: center; opacity: 0; visibility: hidden; transition: all 0.3s ease; padding: 1rem; }
+        .exit-overlay.active { opacity: 1; visibility: visible; }
+        .exit-modal { background: #fff; border-radius: 16px; padding: 2.5rem; width: 100%; max-width: 500px; position: relative; transform: translateY(20px); transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1); box-shadow: var(--shadow-xl); }
+        .exit-overlay.active .exit-modal { transform: translateY(0); }
+        .exit-close { position: absolute; top: 1rem; right: 1rem; width: 32px; height: 32px; background: var(--bg-alt); border-radius: 50%; display: grid; place-items: center; cursor: pointer; border: 1px solid var(--border); color: var(--text-muted); transition: all var(--transition); }
+        .exit-close:hover { background: var(--border); color: var(--text-main); }
+        .exit-eyebrow { font-family: var(--font-mono); font-size: 0.75rem; font-weight: 700; color: var(--primary); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 1rem; display: block; }
+        .exit-modal h2 { font-size: 1.75rem; margin-bottom: 1rem; line-height: 1.3; color: var(--text-main); border: none; padding: 0; }
+        .exit-modal p.exit-lead { font-size: 0.95rem; color: var(--text-muted); margin-bottom: 1.5rem; }
+        .exit-features { display: flex; flex-direction: column; gap: 1rem; margin-bottom: 2rem; }
+        .exit-feature { display: flex; gap: 0.75rem; align-items: flex-start; }
+        .exit-feature-icon { width: 20px; height: 20px; background: var(--primary-light); color: var(--primary); border-radius: 50%; display: grid; place-items: center; flex-shrink: 0; margin-top: 2px; }
+        .exit-feature-icon svg { width: 12px; height: 12px; }
+        .exit-feature-text { font-size: 0.9rem; color: var(--text-muted); line-height: 1.5; }
+        .exit-feature-text strong { color: var(--text-main); }
+        .exit-actions { display: flex; flex-direction: column; gap: 0.75rem; }
+        .exit-footer { margin-top: 1.5rem; text-align: center; font-family: var(--font-mono); font-size: 0.7rem; color: var(--text-light); text-transform: uppercase; letter-spacing: 0.05em; }
+
+        /* ---------- Redesigned Footer ---------- */
+        .dark-footer { background: var(--bg-alt); color: var(--text-muted); border-top: 1px solid var(--border); position: relative; overflow: hidden; }
+        .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 3rem; padding: 5rem 0; position: relative; z-index: 10; }
+        .footer-brand { color: var(--text-main); }
+        .footer-brand p { margin: 1.5rem 0; font-size: 0.95rem; max-width: 300px; color: var(--text-muted); }
+        .footer-contact { font-family: var(--font-mono); font-size: 0.85rem; display: flex; flex-direction: column; gap: 0.75rem; color: var(--text-muted); }
+        .footer-col h4 { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text-main); font-weight: 700; margin-bottom: 1.5rem; border: none; padding: 0; }
+
+        /* Remove bullets specifically for footer lists */
+        .footer-col ul { display: flex; flex-direction: column; gap: 1rem; list-style: none; padding: 0; margin: 0; }
+        .footer-col li { list-style: none; display: block; margin: 0; padding: 0; }
+
+        .footer-col a { color: var(--text-muted); font-size: 0.95rem; font-weight: 500; }
+        .footer-col a:hover { color: var(--primary); }
+        .footer-bottom { border-top: 1px solid var(--border); padding: 2rem 0; display: flex; justify-content: space-between; align-items: center; position: relative; z-index: 10; font-size: 0.85rem; }
+
+        /* Floating WhatsApp */
+        .floating-whatsapp { position: fixed; bottom: 30px; right: 30px; background: #25D366; color: white; width: 60px; height: 60px; border-radius: 50%; z-index: 999; box-shadow: 0 5px 20px rgba(37, 211, 102, 0.4); display: grid; place-items: center; transition: all 0.3s ease; animation: slideIn 0.5s ease; }
+        .floating-whatsapp:hover { transform: translateY(-5px); box-shadow: 0 8px 25px rgba(37, 211, 102, 0.5); background: #1ebc57; color: white; }
+        .floating-whatsapp svg { width: 30px; height: 30px; fill: currentColor; }
+
+        @keyframes slideIn { from { transform: translateX(100%); opacity: 0; } to { transform: translateX(0); opacity: 1; } }
+
+        /* Responsive */
+        @media (max-width: 1024px) {
+          .article-layout { grid-template-columns: 1fr; }
+          .toc-sidebar { position: static; margin-bottom: 2rem; }
+          .footer-grid { grid-template-columns: 1fr 1fr; }
+          .footer-brand { grid-column: 1 / -1; }
+        }
+        @media (max-width: 768px) {
+          .nav-links, .header-actions .lang-select { display: none; }
+          .cta-features-grid { grid-template-columns: 1fr; }
+        }
+        @media (max-width: 600px) {
+          .footer-grid { grid-template-columns: 1fr; }
+          .cta-modern { padding: 3rem 1.5rem; border-radius: 24px; }
+          .article-title { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Reading Progress Bar -->
+    <div class="reading-progress" id="readingProgress"></div>
+
+    <!-- Header -->
+    <header class="header" role="banner">
+        <div class="container header-inner">
+            <a href="/" class="brand">
+                <div class="brand-icon" aria-hidden="true">12</div>
+                12Testers14Days
+            </a>
+            <nav class="nav-links" data-nav-links aria-label="Primary">
+                <a href="/">Home</a>
+                <a href="/pricing/">Pricing</a>
+                <a href="/blog/" class="active" aria-current="page">Guides</a>
+                <a href="/about/">About Us</a>
+                <a href="https://wa.me/923472061598" target="_blank" rel="noopener">WhatsApp Support</a>
+            </nav>
+            <div class="header-actions">
+                
+                <a href="/pricing/" class="btn btn-primary">Get started</a>
+            </div>
+        </div>
+    </header>
+
+    <main id="main">
+        
+        <!-- Breadcrumb -->
+        <div class="container">
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+                <ol>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/blog/">Blog</a></li>
+                    <li aria-current="page">Opt-In Link Guide</li>
+                </ol>
+            </nav>
+        </div>
+
+        <!-- Blog Hero -->
+        <section class="blog-hero">
+            <div class="container">
+                <span class="article-category">Step-by-Step Guide</span>
+                <h1 class="article-title">Google Play Closed Testing Opt-In Link: The Complete Guide</h1>
+                <div class="article-meta">
+                    <span><div class="author-avatar">N</div> Nabeel Saleem</span>
+                    <span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg> 
+                        December 9, 2026
+                    </span>
+                    <span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                        9 min read
+                    </span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Layout (TOC + Article) -->
+        <div class="container article-layout">
+            
+            <!-- Sticky Sidebar -->
+            <aside class="toc-sidebar">
+                <h3>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="8" y1="6" x2="21" y2="6"></line><line x1="8" y1="12" x2="21" y2="12"></line><line x1="8" y1="18" x2="21" y2="18"></line><line x1="3" y1="6" x2="3.01" y2="6"></line><line x1="3" y1="12" x2="3.01" y2="12"></line><line x1="3" y1="18" x2="3.01" y2="18"></line></svg>
+                    Table of Contents
+                </h3>
+                <nav class="toc-list" id="toc">
+                    <a href="#what-is-it" class="active">1. What Is the Opt-In Link?</a>
+                    <a href="#where-to-find">2. Where to Find It in Play Console</a>
+                    <a href="#how-testers-join">3. How Testers Join, Step by Step</a>
+                    <a href="#email-vs-group">4. Email List vs Google Group</a>
+                    <a href="#clock-starts">5. When the 14-Day Clock Starts</a>
+                    <a href="#problems">6. Common Opt-In Link Problems</a>
+                    <a href="#faq">7. Frequently Asked Questions</a>
+                </nav>
+            </aside>
+
+            <!-- Article Body -->
+            <article class="article-content">
+                <p>Every Google Play closed test has a single web link standing between your app and your testers: the <strong>google play closed testing opt in link</strong>. If your testers never open it, your 14-day clock never starts, no matter how perfect your app is.</p>
+
+<p>The opt-in link is easy to overlook. You upload your app bundle, add your tester emails, and assume the test is running — then days pass and the Play Console dashboard still shows zero opted-in testers. In most cases nothing is broken. Your testers simply never completed the one step that enrolls them: opening the opt-in link and tapping "Become a tester."</p>
+
+<!-- Internal Linking Box -->
+<div class="internal-links">
+    <h4>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>
+        Essential Reading
+    </h4>
+    <ul>
+        <li><a href="/blog/google-play-closed-testing-review-time/"><i class="fa-solid fa-clock"></i> Google Play Closed Testing Review Time: How Long?</a></li>
+        <li><a href="/blog/how-to-invite-testers-google-play-closed-testing/"><i class="fa-solid fa-users"></i> How to Invite Testers to Google Play Closed Testing</a></li>
+        <li><a href="/blog/google-play-console-closed-testing-setup/"><i class="fa-solid fa-gear"></i> Google Play Console Closed Testing Setup</a></li>
+        <li><a href="/blog/google-play-14-day-closed-testing-guide/"><i class="fa-solid fa-calendar-check"></i> Google Play 14-Day Closed Testing Guide</a></li>
+    </ul>
+</div>
+
+<!-- Stats Grid -->
+<div class="stats-grid">
+    <div class="stat-card">
+        <span class="stat-number">1</span>
+        <div class="stat-label">Opt-In Link Per Testing Track</div>
+    </div>
+    <div class="stat-card">
+        <span class="stat-number">12</span>
+        <div class="stat-label">Testers Must Opt In To Start The Clock</div>
+    </div>
+    <div class="stat-card">
+        <span class="stat-number">14</span>
+        <div class="stat-label">Consecutive Days After The 12th Opt-In</div>
+    </div>
+</div>
+
+<h2 id="what-is-it">What Is the Google Play Closed Testing Opt-In Link?</h2>
+
+<p>The opt-in link is a unique web address that Google Play generates for each of your closed testing tracks. When a tester opens it, they see a page with your app's name and icon and a button that says "Become a tester." Tapping that button enrolls them in the track, and after that they can download your app from the Google Play Store like any other app — except the general public cannot see or install it.</p>
+
+<p>There is one link per track, not one link per tester. Access is controlled by your tester list, not by the link itself — sharing the link does not let random strangers into your test. Only people whose Google account is on your track's tester list can complete the opt-in; anyone else will be told they are not eligible.</p>
+
+<p>The link is also the one Google puts in the invitation email it sends your testers. Whether they click the link in that email or the one you send them on WhatsApp, they land on the same page — so when testers say they "never got the invite," sending them the link directly usually fixes it.</p>
+
+<div class="info-box">
+    <h4><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg> Key Takeaway</h4>
+    <p>Adding a tester's email to your list does not enroll them. Enrollment only happens when the tester opens the opt-in link and taps "Become a tester."</p>
+</div>
+
+<h2 id="where-to-find">Where to Find Your Opt-In Link in Play Console</h2>
+
+<p>Finding the link takes less than a minute. In Play Console, go to <strong>Release</strong>, then <strong>Testing</strong>, then <strong>Closed testing</strong>. Select the track your app is on — most developers use the default "Closed testing" track — and open the <strong>Testers</strong> tab. That tab shows your tester list and a <strong>Copy link</strong> button. That is your opt-in link.</p>
+
+<p>A few things to know before you share it. First, the link exists as soon as the track is set up, but testers cannot install your app through it until Google has approved your closed testing release — if you share it while the release is still in review, testers will see that the app is not available yet, which is normal and does not mean the link is broken. Second, if you create a second track, it gets its own link, so always copy the link from the track your testers are actually listed on.</p>
+
+<p>Third, the invitation email Google sends is not instant and sometimes lands in spam. Do not rely on it — copy the link yourself and send it to your testers directly with a short message: "Open this link on your Android phone, tap Become a tester, then install the app from the Play Store."</p>
+
+<h2 id="how-testers-join">How Testers Join With the Opt-In Link, Step by Step</h2>
+
+<p>Send your testers these five steps exactly — most opt-in failures happen because a tester skips a step or uses the wrong Google account.</p>
+
+<ol>
+    <li><strong>Open the link on the Android device.</strong> The tester opens the opt-in link on the Android phone or tablet they will test with, signed into the same Google account you added to the tester list.</li>
+    <li><strong>Tap "Become a tester."</strong> This is the enrollment step. Until the tester taps this button, they are not counted toward your 12 testers.</li>
+    <li><strong>Tap "Download it on Google Play."</strong> The opt-in page shows a download button that opens your app's private Play Store listing, visible only to opted-in testers.</li>
+    <li><strong>Install the app from the Play Store.</strong> The install works like any other app install. If the Play Store shows the app as unavailable, the tester is almost certainly signed into the wrong Google account.</li>
+    <li><strong>Open the app and use it.</strong> Installing is not enough — Google counts engagement, so the tester needs to actually open and use the app during the 14 days.</li>
+</ol>
+
+<p>After opting in, a tester can leave feedback from the Play Store listing, and can opt out at any time from the same link. If a tester opts out mid-test and your count drops below 12, your progress can stall — which is why experienced developers recruit 14 or 15 testers instead of exactly 12.</p>
+
+<h2 id="email-vs-group">Email List vs Google Group: Two Ways to Manage Testers</h2>
+
+<p>Play Console gives you two ways to decide who can use your opt-in link. The first is an <strong>email list</strong>: you add individual Google account email addresses, and only those accounts can opt in. The second is a <strong>Google Group</strong>: you link a group to the track, and any member of that group can opt in through the link.</p>
+
+<p>For a 12-tester run, an email list is usually simpler: you control exactly who is on it, you can see at a glance who has opted in, and removing someone is one click. A Google Group makes sense when your tester pool changes often or you run repeated tests with the same community — but group membership can be slow to sync, and a tester who just joined the group may need to wait before the link accepts them.</p>
+
+<h2 id="clock-starts">When Does the 14-Day Clock Actually Start?</h2>
+
+<p>This is the detail that causes the most lost weeks. The 14-day clock does <strong>not</strong> start when you upload your app, create the track, copy the opt-in link, or when your first tester opts in. It starts the moment your <strong>12th tester opts in on the closed testing track</strong> — and only after Google has approved the closed testing release.</p>
+
+<p>That means the days you spend waiting for review, and the days you spend chasing testers to click the link, do not count toward the 14 days. The countdown itself is 14 consecutive days from the 12th opt-in. If your tester count drops to 11 on day 10 because someone uninstalled the app, the streak can break and you may have to start over — so recruit a buffer, check the opted-in count daily, and replace dropouts immediately.</p>
+
+<div class="info-box warning">
+    <h4><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg> Do Not Share the Link Publicly and Expect Signups</h4>
+    <p>Posting your opt-in link on Reddit or in a public group does not add people to your test. Only accounts already on your tester list can opt in, and public sharing invites spam reports. Grow your tester list first, then send the link to the people on it.</p>
+</div>
+
+<h2 id="problems">Common Opt-In Link Problems and How to Fix Them</h2>
+
+<p>Almost every opt-in problem has one of five causes — work through them in order before you assume something is broken.</p>
+
+<div class="mistake-grid">
+    <div class="mistake-card">
+        <div class="mistake-number">1</div>
+        <h4>"This app is not available" or "Item not found"</h4>
+        <p>The tester is signed into an account that is not on your tester list, or your closed testing release has not been approved yet. Check the email address letter by letter, confirm the tester is using that exact account, and confirm in Play Console that the release is approved, not still in review.</p>
+    </div>
+    <div class="mistake-card">
+        <div class="mistake-number">2</div>
+        <h4>The "Become a tester" button is missing</h4>
+        <p>The tester has already opted in — the button disappears after enrollment — or they opened the link while signed into the wrong account. Ask them to check the account shown in the Play Store app, switch to the invited account, and reopen the link.</p>
+    </div>
+    <div class="mistake-card">
+        <div class="mistake-number">3</div>
+        <h4>App does not appear in the Play Store after opting in</h4>
+        <p>There can be a delay of a few hours between opting in and the private listing appearing. Ask the tester to wait, then open the Play Store with the correct account and search for the app by its exact name. Clearing the Play Store app cache also resolves this in many cases.</p>
+    </div>
+    <div class="mistake-card">
+        <div class="mistake-number">4</div>
+        <h4>Tester opted out by accident</h4>
+        <p>Anyone can opt out from the same opt-in link or from the Play Store listing. If it happens mid-test, send them the link again and ask them to opt back in immediately — days they were opted out do not count toward the 14 consecutive days.</p>
+    </div>
+    <div class="mistake-card">
+        <div class="mistake-number">5</div>
+        <h4>Link opens a different app or the wrong track</h4>
+        <p>You copied the link from a different track than the one your testers are listed on — each track has its own link. Go back to Play Console, open the correct track, copy the link from its Testers tab, and resend it.</p>
+    </div>
+</div>
+
+<h2 id="using-a-service">Getting 12 Testers Without Chasing People for a Link</h2>
+
+<p>Finding 12 real people who will open a link, install your app, and use it every day for two weeks is the hardest part of the whole process. Friends promise to help and forget by day three; strangers in testing groups ask you to test their app in return, then disappear. Every dropout puts your 14-day streak at risk.</p>
+
+<p>That is why many solo developers use a dedicated testing service. Our service provides <strong>12 real testers for 14 days for $39</strong>, with a <strong>free retest</strong> if your test does not complete. The testers use real Android devices and their own aged Google accounts, opt in through your link, and use the app daily. Testing starts within hours of your order, and you keep full control of your Play Console throughout.</p>
+
+<p>Whether you recruit testers yourself or use a service, the rule is the same: confirm all 12 opt-ins in Play Console before you relax.</p>
+
+<!-- FAQ Section -->
+<section class="faq-section" id="faq">
+    <h2>Frequently Asked Questions About the Opt-In Link</h2>
+
+    <div class="faq-item active">
+        <div class="faq-question" onclick="toggleFaq(this)">
+            <span>Can I share the opt-in link publicly to get more testers?</span>
+            <i class="fa-solid fa-chevron-down faq-icon"></i>
+        </div>
+        <div class="faq-answer">
+            <p>Sharing the link publicly does not add anyone to your test. Only Google accounts already on your track's tester list can complete the opt-in. Add people to your tester list first, then send the link to them directly.</p>
+        </div>
+    </div>
+
+    <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+            <span>Does the Google Play closed testing opt-in link expire?</span>
+            <i class="fa-solid fa-chevron-down faq-icon"></i>
+        </div>
+        <div class="faq-answer">
+            <p>The link stays valid for as long as the testing track exists. If you delete the track or create a new one, the old link stops working and the new track gets a new link — so always copy the link from the track your testers are listed on.</p>
+        </div>
+    </div>
+
+    <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+            <span>Can testers join without the opt-in link?</span>
+            <i class="fa-solid fa-chevron-down faq-icon"></i>
+        </div>
+        <div class="faq-answer">
+            <p>There is no way around the opt-in step itself. Testers can reach the opt-in page through the invitation email Google sends them, which contains the same link, or through the link you send them directly — either way, they must open the page and tap "Become a tester."</p>
+        </div>
+    </div>
+
+    <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+            <span>What happens if a tester opts out in the middle of the 14 days?</span>
+            <i class="fa-solid fa-chevron-down faq-icon"></i>
+        </div>
+        <div class="faq-answer">
+            <p>Your active tester count drops immediately. If it falls below 12, your 14-day streak can break and you may have to start over. Send the tester the link again right away, and keep 14 or 15 testers on your list as a buffer so one dropout never breaks the test.</p>
+        </div>
+    </div>
+
+    <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+            <span>Is the opt-in link the same for every tester?</span>
+            <i class="fa-solid fa-chevron-down faq-icon"></i>
+        </div>
+        <div class="faq-answer">
+            <p>Yes. There is one link per closed testing track, and every tester on that track uses it. Access is controlled by the tester list, not by unique links — so if a tester cannot opt in, their account is almost certainly not on the list, or they are signed into a different account.</p>
+        </div>
+    </div>
+</section>
+
+<h2 style="margin-top: 40px;">Final Thoughts</h2>
+<p>The <strong>google play closed testing opt in link</strong> is a small piece of the publishing process, but it turns a list of email addresses into a real test. Add your testers to the track, copy the link from the Testers tab, send it to them directly with clear instructions, and verify in Play Console that all 12 have opted in.</p>
+
+            </article>
+        </div>
+    </main>
+
+    <!-- Redesigned Bottom CTA Section matching Master Template -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-modern">
+                <span class="cta-modern-badge">Trusted by 10,000+ apps</span>
+                <h2>Ready to publish your app?</h2>
+                <p>Get Google Play production access with real testers, guaranteed results, and expert support every step of the way.</p>
+                
+                <div class="cta-features-grid">
+                    <div class="cta-feature-box">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                        <div class="cta-feature-text">12 professional testers</div>
+                    </div>
+                    <div class="cta-feature-box">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                        <div class="cta-feature-text">Production access guarantee</div>
+                    </div>
+                    <div class="cta-feature-box">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                        <div class="cta-feature-text">14-day testing (2 days buffer)</div>
+                    </div>
+                    <div class="cta-feature-box">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
+                        <div class="cta-feature-text">24/7 expert support</div>
+                    </div>
+                </div>
+                
+                <a href="/pricing/" class="btn-white">Get Started</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Exit Intent Popup Modal -->
+    <div class="exit-overlay" id="exitIntentPopup">
+        <div class="exit-modal">
+            <div class="exit-close" id="closeExitPopup">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </div>
+            <span class="exit-eyebrow">Before you go</span>
+            <h2>Leaving so soon? Your doubts shouldn't hold you back.</h2>
+            <p class="exit-lead">Whatever is holding you back, it is probably one of these three:</p>
+            
+            <div class="exit-features">
+                <div class="exit-feature">
+                    <div class="exit-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div>
+                    <div class="exit-feature-text"><strong>If Google says no, you pay nothing.</strong> Full refund or a free retest, your choice, in writing.</div>
+                </div>
+                <div class="exit-feature">
+                    <div class="exit-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div>
+                    <div class="exit-feature-text"><strong>We never touch your Play Console.</strong> You upload one CSV yourself and keep full control.</div>
+                </div>
+                <div class="exit-feature">
+                    <div class="exit-feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div>
+                    <div class="exit-feature-text"><strong>Testing starts within 4-6 hours.</strong> Order now and your closed test is filling today.</div>
+                </div>
+            </div>
+            
+            <div class="exit-actions">
+                <a href="/pricing/" class="btn btn-primary btn-block btn-lg" style="box-shadow: 0 10px 20px -10px var(--primary);">Finish my order · $39.00</a>
+                <a href="https://wa.me/923472061598" target="_blank" rel="noopener" class="btn btn-outline btn-block btn-lg">Ask a human first</a>
+            </div>
+            
+            <div class="exit-footer">
+                4.9/5 ACROSS 3000+ REVIEWS · 100% MONEY-BACK GUARANTEE
+            </div>
+        </div>
+    </div>
+
+    <!-- Site Footer -->
+    <footer class="dark-footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand footer-col">
+                    <a href="/" class="brand" style="color:#0f172a;">
+                        <div class="brand-icon" aria-hidden="true">12</div>
+                        12Testers14Days
+                    </a>
+                    <p>Professional Google Play closed testing service. 12 real testers in 24 hours.</p>
+                    <div class="footer-contact">
+                        <span>✉ <a href="mailto:ssbasemaker@gmail.com" style="color:inherit; font-weight:normal;">ssbasemaker@gmail.com</a></span>
+                        <span style="color:var(--accent); font-weight:600;">
+                            <a href="https://wa.me/923472061598" target="_blank" rel="noopener" style="color:inherit;">✆ +92 347 2061598</a>
+                        </span>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="/about/">About Us</a></li>
+                        <li><a href="/app-rejected/">App Rejected?</a></li>
+                        <li><a href="/android-app-testing-service/">Android App Testing Service</a></li>
+                        <li><a href="/contact/">Support</a></li>
+                        <li><a href="/blog/">Blog</a></li>
+                        <li><a href="/blog/">Guides</a></li>
+                        <li><a href="/for-agencies/">For Agencies</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="/contact/">Contact Us</a></li>
+                        <li><a href="/privacy-policy/">Privacy Policy</a></li>
+                        <li><a href="/terms-conditions/">Terms & Conditions</a></li>
+                        <li><a href="/refund-policy/">Refund Policy</a></li>
+                        <li><a href="/referral-policy/">Referral Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div>© 2026 12 Testers for 14 Days. All rights reserved.</div>
+                <div>Made for Android developers · Not affiliated with Google LLC.</div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/923472061598" target="_blank" rel="noopener" class="floating-whatsapp" aria-label="Chat on WhatsApp">
+        <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+    </a>
+
+    <!-- Interactive Scripts -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+          // 1. Reading Progress Bar
+          const progressBar = document.getElementById('readingProgress');
+          window.addEventListener('scroll', () => {
+            const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const scrolled = (winScroll / height) * 100;
+            progressBar.style.width = scrolled + '%';
+          });
+
+          // 2. TOC ScrollSpy Active State
+          const tocLinks = document.querySelectorAll('.toc-list a');
+          const sections = Array.from(tocLinks).map(link => document.querySelector(link.getAttribute('href')));
+          
+          window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+              if (section) {
+                const sectionTop = section.offsetTop;
+                if (pageYOffset >= sectionTop - 150) {
+                  current = section.getAttribute('id');
+                }
+              }
+            });
+            tocLinks.forEach(link => {
+              link.classList.remove('active');
+              if (link.getAttribute('href').includes(current) && current !== '') {
+                link.classList.add('active');
+              }
+            });
+          });
+
+          // 3. Smooth Scroll for TOC
+          tocLinks.forEach(link => {
+            link.addEventListener('click', function(e) {
+              e.preventDefault();
+              const target = document.querySelector(this.getAttribute('href'));
+              if (target) {
+                window.scrollTo({
+                  top: target.offsetTop - 100,
+                  behavior: 'smooth'
+                });
+              }
+            });
+          });
+
+          // 4. FAQ Accordion Logic
+          const faqQuestions = document.querySelectorAll('.faq-question');
+          faqQuestions.forEach(question => {
+            question.addEventListener('click', () => {
+              const item = question.parentElement;
+              const isActive = item.classList.contains('active');
+              
+              document.querySelectorAll('.faq-item').forEach(faq => {
+                faq.classList.remove('active');
+                faq.querySelector('.faq-icon').textContent = '+';
+              });
+              
+              if (!isActive) {
+                item.classList.add('active');
+                question.querySelector('.faq-icon').textContent = '−';
+              }
+            });
+          });
+
+          // 5. Exit Intent Popup Logic
+          const exitPopup = document.getElementById('exitIntentPopup');
+          const closeBtn = document.getElementById('closeExitPopup');
+          let hasShownPopup = sessionStorage.getItem('exitIntentShown');
+
+          document.addEventListener('mouseleave', (e) => {
+            if (e.clientY <= 0 && !hasShownPopup) {
+              exitPopup.classList.add('active');
+              sessionStorage.setItem('exitIntentShown', 'true');
+              hasShownPopup = true;
+            }
+          });
+
+          if (closeBtn) {
+              closeBtn.addEventListener('click', () => exitPopup.classList.remove('active'));
+          }
+          if (exitPopup) {
+              exitPopup.addEventListener('click', (e) => {
+                if (e.target === exitPopup) exitPopup.classList.remove('active');
+              });
+          }
+        });
+    </script>
+</body>
+</html>
